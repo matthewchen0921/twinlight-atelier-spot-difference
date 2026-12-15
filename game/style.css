@@ -1,0 +1,20 @@
+/* Twinlight Atelier page frame: a dark gallery wall around the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14101f; }
+body {
+  min-height: 100vh; display: grid; place-items: center;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #3a2b5c 0%, transparent 60%),
+    radial-gradient(800px 500px at 88% 108%, #173a3f 0%, transparent 55%),
+    #14101f;
+  font-family: Georgia, 'Times New Roman', serif; color: #f3e9d2;
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+#game {
+  display: block; width: 100%; height: auto; border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(243,233,210,.14);
+  cursor: crosshair; background: #1d1730;
+}
+#fallback { text-align: center; opacity: .75; font-size: 15px; }
+#game:focus { outline: 2px solid #e8b34b; outline-offset: 3px; }
+@media (max-width: 760px) { #stage { padding: 4px; } #fallback { font-size: 13px; } }
